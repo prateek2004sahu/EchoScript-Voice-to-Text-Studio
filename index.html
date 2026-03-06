@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EchoScript — Voice to Text Studio</title>
+
+<!-- PDF & Image -->
+<script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<h1>EchoScript</h1>
+<p class="tagline">Turn your voice into text instantly</p>
+
+<p id="status">Tap Start to begin</p>
+
+<div class="mic-container">
+<div class="wave"></div>
+<button id="startBtn">🎙 Start</button>
+<button id="stopBtn">⛔ Stop</button>
+</div>
+
+<div class="output" id="capture">
+<p id="transcript">Your speech will appear here...</p>
+</div>
+
+<div class="actions">
+<button id="pdfBtn">📄 PDF</button>
+<button id="imgBtn">🖼 Image</button>
+<button id="copyBtn">📋 Copy</button>
+<button id="clearBtn">🧹 Clear</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

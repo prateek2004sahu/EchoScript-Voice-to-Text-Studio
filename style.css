@@ -1,0 +1,155 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Poppins",sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:linear-gradient(270deg,#6a11cb,#2575fc,#ff4ecd,#6a11cb);
+background-size:600% 600%;
+animation:bgMove 18s ease infinite;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+/* APP CARD */
+
+.app{
+width:520px;
+padding:40px;
+border-radius:30px;
+
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(20px);
+
+text-align:center;
+color:white;
+
+box-shadow:0 10px 40px rgba(0,0,0,.25);
+
+animation:cardIn .7s ease;
+}
+
+@keyframes cardIn{
+from{opacity:0;transform:translateY(40px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+h1{
+font-size:36px;
+letter-spacing:2px;
+margin-bottom:5px;
+}
+
+.tagline{
+font-size:14px;
+opacity:.85;
+margin-bottom:18px;
+letter-spacing:1px;
+}
+
+#status{
+margin-bottom:25px;
+font-weight:600;
+letter-spacing:1px;
+}
+
+/* MIC */
+
+.mic-container{
+position:relative;
+margin-bottom:25px;
+}
+
+.wave{
+position:absolute;
+top:50%;
+left:50%;
+width:140px;
+height:140px;
+border-radius:50%;
+transform:translate(-50%,-50%);
+background:radial-gradient(circle,#ff4ecd,#6a11cb);
+opacity:0;
+}
+
+.listening .wave{
+animation:wavePulse 1.5s infinite;
+opacity:.6;
+}
+
+@keyframes wavePulse{
+0%{transform:translate(-50%,-50%) scale(1)}
+100%{transform:translate(-50%,-50%) scale(1.8);opacity:0}
+}
+
+/* BUTTONS */
+
+button{
+padding:14px 26px;
+border:none;
+border-radius:30px;
+
+font-size:16px;
+cursor:pointer;
+color:white;
+
+background:linear-gradient(135deg,#ff4ecd,#6a11cb);
+
+margin:6px;
+
+transition:all .25s ease;
+}
+
+button:hover{
+transform:translateY(-3px) scale(1.07);
+box-shadow:0 8px 20px rgba(0,0,0,.35);
+}
+
+/* OUTPUT */
+
+.output{
+min-height:190px;
+padding:22px;
+border-radius:20px;
+
+background:rgba(255,255,255,.2);
+backdrop-filter:blur(12px);
+
+text-align:left;
+line-height:1.7;
+
+overflow:auto;
+margin:20px 0;
+
+transition:.3s;
+}
+
+.listening .output{
+box-shadow:0 0 20px #ffffff;
+transform:scale(1.02);
+}
+
+.output p{
+white-space:pre-wrap;
+word-break:break-word;
+}
+
+/* ACTIONS */
+
+.actions{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+justify-content:center;
+}
